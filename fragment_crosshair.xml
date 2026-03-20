@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+
+        <!-- Preview -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" app:cardBackgroundColor="#080C14" app:cardCornerRadius="16dp" app:cardElevation="0dp" app:strokeColor="#1A2540" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp" android:src="@drawable/ic_crosshair" android:layout_marginEnd="8dp"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Preview Crosshair" android:textColor="#FFFFFF" android:textSize="14sp" android:fontFamily="sans-serif-bold"/>
+                    <Switch android:id="@+id/switch_crosshair" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumbTint="#00D4FF" android:trackTint="#002A33"/>
+                </LinearLayout>
+                <com.zfxsensi.free.ui.CrosshairFragment$CrosshairView android:id="@+id/crosshair_view" android:layout_width="match_parent" android:layout_height="180dp" android:background="@drawable/crosshair_preview_bg"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Sliders -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" app:cardBackgroundColor="#0F1520" app:cardCornerRadius="16dp" app:cardElevation="0dp" app:strokeColor="#1A2540" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ukuran &amp; Bentuk" android:textColor="#FFFFFF" android:textSize="14sp" android:fontFamily="sans-serif-bold" android:layout_marginBottom="14dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="2dp"><TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Ukuran" android:textColor="#8899BB" android:textSize="12sp"/><TextView android:id="@+id/tv_size_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10px" android:textColor="#00D4FF" android:textSize="12sp" android:background="@drawable/tag_ff_bg" android:paddingHorizontal="8dp" android:paddingVertical="2dp"/></LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_size" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="4" android:valueTo="50" android:stepSize="1" android:value="10" app:thumbColor="#00D4FF" app:trackColorActive="#00D4FF" app:trackColorInactive="#1A2540" android:layout_marginBottom="8dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="2dp"><TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Ketebalan" android:textColor="#8899BB" android:textSize="12sp"/><TextView android:id="@+id/tv_thickness_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2px" android:textColor="#00D4FF" android:textSize="12sp" android:background="@drawable/tag_ff_bg" android:paddingHorizontal="8dp" android:paddingVertical="2dp"/></LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_thickness" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="1" android:valueTo="12" android:stepSize="1" android:value="2" app:thumbColor="#00D4FF" app:trackColorActive="#00D4FF" app:trackColorInactive="#1A2540" android:layout_marginBottom="8dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="2dp"><TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Jarak Tengah" android:textColor="#8899BB" android:textSize="12sp"/><TextView android:id="@+id/tv_gap_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3px" android:textColor="#00D4FF" android:textSize="12sp" android:background="@drawable/tag_ff_bg" android:paddingHorizontal="8dp" android:paddingVertical="2dp"/></LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_gap" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="0" android:valueTo="20" android:stepSize="1" android:value="3" app:thumbColor="#00D4FF" app:trackColorActive="#00D4FF" app:trackColorInactive="#1A2540" android:layout_marginBottom="8dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="2dp"><TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Opacity" android:textColor="#8899BB" android:textSize="12sp"/><TextView android:id="@+id/tv_opacity_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="100%" android:textColor="#00D4FF" android:textSize="12sp" android:background="@drawable/tag_ff_bg" android:paddingHorizontal="8dp" android:paddingVertical="2dp"/></LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_opacity" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="10" android:valueTo="100" android:stepSize="5" android:value="100" app:thumbColor="#00D4FF" app:trackColorActive="#00D4FF" app:trackColorInactive="#1A2540"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Toggles -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" app:cardBackgroundColor="#0F1520" app:cardCornerRadius="16dp" app:cardElevation="0dp" app:strokeColor="#1A2540" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Opsi Tambahan" android:textColor="#FFFFFF" android:textSize="14sp" android:fontFamily="sans-serif-bold" android:layout_marginBottom="12dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp"><TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Center Dot" android:textColor="#8899BB" android:textSize="13sp"/><Switch android:id="@+id/switch_dot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:thumbTint="#4B9DFF" android:trackTint="#1A3060"/></LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical"><TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Outline / Shadow" android:textColor="#8899BB" android:textSize="13sp"/><Switch android:id="@+id/switch_outline" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:thumbTint="#4B9DFF" android:trackTint="#1A3060"/></LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Colors - 8 warna -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" app:cardBackgroundColor="#0F1520" app:cardCornerRadius="16dp" app:cardElevation="0dp" app:strokeColor="#1A2540" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Warna (8 Pilihan)" android:textColor="#FFFFFF" android:textSize="14sp" android:fontFamily="sans-serif-bold" android:layout_marginBottom="10dp"/>
+                <RadioGroup android:id="@+id/radio_color" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radio_color_0" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:buttonTint="#FF0000" android:checked="true" android:text="" android:background="#1A0008" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_color_1" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:buttonTint="#00FF00" android:text="" android:background="#001A08" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_color_2" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:buttonTint="#FFFFFF" android:text="" android:background="#1A1A1A" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_color_3" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:buttonTint="#FFFF00" android:text="" android:background="#1A1A00" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_color_4" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:buttonTint="#FF6B35" android:text="" android:background="#1A0A00" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_color_5" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:buttonTint="#00D4FF" android:text="" android:background="#001A22" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_color_6" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:buttonTint="#FF00FF" android:text="" android:background="#1A001A" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_color_7" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:buttonTint="#FF8C00" android:text="" android:background="#1A0D00"/>
+                </RadioGroup>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Style - 6 gaya -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" app:cardBackgroundColor="#0F1520" app:cardCornerRadius="16dp" app:cardElevation="0dp" app:strokeColor="#1A2540" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Gaya (6 Style)" android:textColor="#FFFFFF" android:textSize="14sp" android:fontFamily="sans-serif-bold" android:layout_marginBottom="10dp"/>
+                <RadioGroup android:id="@+id/radio_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <RadioButton android:id="@+id/radio_style_0" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="+" android:textSize="20sp" android:textColor="#8899BB" android:buttonTint="#4B9DFF" android:checked="true" android:gravity="center" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_style_1" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="•" android:textSize="20sp" android:textColor="#8899BB" android:buttonTint="#4B9DFF" android:gravity="center" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_style_2" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="✕" android:textSize="16sp" android:textColor="#8899BB" android:buttonTint="#4B9DFF" android:gravity="center" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_style_3" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="○" android:textSize="18sp" android:textColor="#8899BB" android:buttonTint="#4B9DFF" android:gravity="center" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_style_4" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="T" android:textSize="16sp" android:textColor="#8899BB" android:buttonTint="#4B9DFF" android:gravity="center" android:layout_marginEnd="3dp"/>
+                    <RadioButton android:id="@+id/radio_style_5" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="[ ]" android:textSize="12sp" android:textColor="#8899BB" android:buttonTint="#4B9DFF" android:gravity="center"/>
+                </RadioGroup>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Apply -->
+        <com.google.android.material.button.MaterialButton android:id="@+id/btn_apply_crosshair" android:layout_width="match_parent" android:layout_height="52dp" android:text="💾  Simpan Crosshair" android:textSize="14sp" android:background="@drawable/btn_primary_bg" app:cornerRadius="14dp" app:elevation="0dp" android:textColor="#FFFFFF" style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary palette -->
+    <color name="bg_dark">#080C14</color>
+    <color name="bg_card">#0F1520</color>
+    <color name="bg_card2">#111927</color>
+    <color name="accent_blue">#4B9DFF</color>
+    <color name="accent_cyan">#00D4FF</color>
+    <color name="accent_orange">#FF6B35</color>
+    <color name="accent_green">#00E676</color>
+    <color name="accent_red">#FF3D5A</color>
+    <color name="accent_yellow">#FFD600</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8899BB</color>
+    <color name="text_hint">#445577</color>
+    <color name="divider">#1A2540</color>
+    <color name="surface">#13192A</color>
+    <color name="ripple">#334477</color>
+    <color name="gradient_start">#0D1525</color>
+    <color name="gradient_end">#080C14</color>
+    <color name="tab_selected">#4B9DFF</color>
+    <color name="tab_unselected">#445577</color>
+    <color name="switch_track">#1A2540</color>
+    <color name="switch_thumb">#4B9DFF</color>
+    <color name="slider_active">#4B9DFF</color>
+    <color name="slider_inactive">#1A2540</color>
+    <color name="warning_bg">#1A0F05</color>
+    <color name="warning_border">#FF6B35</color>
+    <color name="shizuku_off">#FF3D5A</color>
+    <color name="shizuku_on">#00E676</color>
+</resources>

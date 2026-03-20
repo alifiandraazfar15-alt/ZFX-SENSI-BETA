@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_dark">
+
+    <!-- ===== HEADER ===== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/bg_card"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="0dp">
+
+        <!-- Top row: logo + title + buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:src="@mipmap/ic_launcher"
+                android:scaleType="fitCenter"
+                android:layout_marginEnd="10dp"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ZFX SENSI"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    android:fontFamily="sans-serif-black"
+                    android:letterSpacing="0.1"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Free Fire Tools • by Farr"
+                    android:textColor="#445577"
+                    android:textSize="11sp"/>
+            </LinearLayout>
+
+            <!-- Device info button -->
+            <ImageView
+                android:id="@+id/btn_device_info"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/ic_phone"
+                android:padding="6dp"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/input_bg"/>
+
+            <!-- Settings button -->
+            <ImageView
+                android:id="@+id/btn_settings"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@drawable/ic_settings"
+                android:padding="6dp"
+                android:layout_marginEnd="4dp"
+                android:background="@drawable/input_bg"/>
+
+            <!-- Channel button -->
+            <ImageView
+                android:id="@+id/btn_channel"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@android:drawable/ic_dialog_info"
+                android:padding="8dp"
+                android:background="@drawable/input_bg"
+                android:tint="#4B9DFF"/>
+
+        </LinearLayout>
+
+        <!-- Shizuku status banner -->
+        <LinearLayout
+            android:id="@+id/layout_shizuku_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/shizuku_inactive_bg"
+            android:padding="10dp"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/iv_shizuku_dot"
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:src="@drawable/dot_inactive"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/tv_shizuku_status"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Memeriksa Shizuku..."
+                android:textColor="#FF3D5A"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif-medium"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TAP"
+                android:textColor="#FF6B35"
+                android:textSize="10sp"
+                android:background="@drawable/warning_bg"
+                android:paddingHorizontal="6dp"
+                android:paddingVertical="2dp"/>
+
+        </LinearLayout>
+
+        <!-- Tab layout -->
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tab_layout"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            app:tabTextColor="#445577"
+            app:tabSelectedTextColor="#4B9DFF"
+            app:tabIndicatorColor="#4B9DFF"
+            app:tabIndicatorHeight="3dp"
+            app:tabBackground="@android:color/transparent"
+            app:tabRippleColor="#22334477"
+            app:tabMode="fixed"
+            app:tabGravity="fill"/>
+
+    </LinearLayout>
+
+    <!-- ===== FRAGMENT CONTAINER ===== -->
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Detection status -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardBackgroundColor="#0F1520"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#1A3060"
+            app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="16dp">
+                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_gamepad" android:layout_marginEnd="10dp"/>
+                <TextView android:id="@+id/tv_detect_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔍 Mendeteksi Free Fire..." android:textColor="#8899BB" android:textSize="13sp" android:fontFamily="sans-serif-medium"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- FF Normal card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/layout_ff_normal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardBackgroundColor="#0D1A30"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#1A3060"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Free Fire" android:textColor="#FFFFFF" android:textSize="16sp" android:fontFamily="sans-serif-bold" android:layout_weight="1" android:layout_width="0dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FF NORMAL" android:textColor="#4B9DFF" android:textSize="10sp" android:background="@drawable/tag_ff_bg" android:paddingHorizontal="8dp" android:paddingVertical="3dp"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="14dp">
+                    <TextView android:id="@+id/tv_ff_status" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Memeriksa..." android:textColor="#8899BB" android:textSize="12sp"/>
+                    <TextView android:id="@+id/tv_ff_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textColor="#445577" android:textSize="12sp"/>
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_launch_ff"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="🚀  Buka Free Fire"
+                    android:textSize="14sp"
+                    android:background="@drawable/btn_primary_bg"
+                    app:cornerRadius="12dp"
+                    app:elevation="0dp"
+                    android:textColor="#FFFFFF"
+                    style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_install_ff"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="⬇  Install Free Fire"
+                    android:textSize="13sp"
+                    android:background="@drawable/input_bg"
+                    app:cornerRadius="12dp"
+                    app:elevation="0dp"
+                    android:textColor="#4B9DFF"
+                    android:visibility="gone"
+                    android:layout_marginTop="8dp"
+                    style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- FF MAX card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/layout_ff_max"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardBackgroundColor="#1A0D00"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#331A00"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Free Fire MAX" android:textColor="#FFFFFF" android:textSize="16sp" android:fontFamily="sans-serif-bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FF MAX" android:textColor="#FF6B35" android:textSize="10sp" android:background="@drawable/tag_ffmax_bg" android:paddingHorizontal="8dp" android:paddingVertical="3dp"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="14dp">
+                    <TextView android:id="@+id/tv_ffmax_status" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Memeriksa..." android:textColor="#8899BB" android:textSize="12sp"/>
+                    <TextView android:id="@+id/tv_ffmax_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textColor="#445577" android:textSize="12sp"/>
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_launch_ffmax"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="🚀  Buka Free Fire MAX"
+                    android:textSize="14sp"
+                    android:background="@drawable/btn_orange_bg"
+                    app:cornerRadius="12dp"
+                    app:elevation="0dp"
+                    android:textColor="#FFFFFF"
+                    style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_install_ffmax"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="⬇  Install Free Fire MAX"
+                    android:textSize="13sp"
+                    android:background="@drawable/input_bg"
+                    app:cornerRadius="12dp"
+                    app:elevation="0dp"
+                    android:textColor="#FF6B35"
+                    android:visibility="gone"
+                    android:layout_marginTop="8dp"
+                    style="@style/Widget.MaterialComponents.Button.UnelevatedButton"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Cooldown label -->
+        <TextView
+            android:id="@+id/tv_cooldown_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⏳ Cooldown 10s"
+            android:textColor="#FFD600"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:background="@drawable/card_bg"
+            android:padding="12dp"
+            android:visibility="gone"
+            android:fontFamily="sans-serif-medium"/>
+
+    </LinearLayout>
+</ScrollView>

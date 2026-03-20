@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZFX Sensi</string>
+    <string name="shizuku_not_active">⚠️ Shizuku Tidak Aktif!</string>
+    <string name="shizuku_desc">Shizuku harus aktif untuk menggunakan ZFX Sensi. Aktifkan Shizuku terlebih dahulu.</string>
+    <string name="ff_normal_pkg">com.dts.freefireth</string>
+    <string name="ff_max_pkg">com.dts.freefiremax</string>
+    <string name="channel_url">https://whatsapp.com/channel/0029Vb75yWJ84OmCVEFYuq2D</string>
+    <string name="developer">Farr</string>
+    <string name="version">v1.0.0</string>
+    <string name="cooldown_game">Cooldown 10S…</string>
+    <string name="cooldown_app">Cooldown 5S…</string>
+    <string name="apply_success">✅ Berhasil diterapkan!</string>
+    <string name="apply_failed">❌ Gagal menerapkan. Pastikan Shizuku aktif.</string>
+    <string name="reset_success">🔄 DPI berhasil direset ke default</string>
+    <string name="ff_not_found">Free Fire tidak ditemukan di perangkat ini</string>
+</resources>
